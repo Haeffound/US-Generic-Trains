@@ -49,7 +49,7 @@
             carLength: 19.55,
             trainWidth: 3.05,
             minStationLength: 44,
-            maxStationLength: 82,
+            maxStationLength: 83,
         },
         appearance: {catenary: false},
     });
