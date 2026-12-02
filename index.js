@@ -1,7 +1,7 @@
 (function () {
     window.SubwayBuilderAPI.trains.modifyTrainType('heavy-metro', {
         name: 'Great Society Metro',
-        description: 'Generic heavy rail metro train based off Great Society Metro trains typically used in systems built in the 1960s and later.',
+        description: 'Heavy metro based off Great Society Metro trains typically used in systems built in the 1960s and later.',
         stats: {
             maxSpeed: 31.3,
             maxAcceleration: 1.25,
@@ -37,7 +37,7 @@
     });
     window.SubwayBuilderAPI.trains.modifyTrainType('light-metro', {
         name: 'Hitachi Driverless Metro',
-        description: 'This fully autonomous metro is present in Honolulu, Hawaii.',
+        description: 'Light autonomous metro modeled after the Skyline in Honolulu, Hawaii.',
         stats: {
             maxSpeed: 29.2,
             maxSlopePercentage: 5.5,
@@ -58,7 +58,7 @@
     });
     window.SubwayBuilderAPI.trains.modifyTrainType('commuter-rail', {
         name: 'Stadler KISS EMU',
-        description: 'Bilevel EMU, based on the recent Caltrain upgrade.',
+        description: 'Bilevel EMU for longer distances, based on the recent Caltrain upgrade, they can only run on electrified tracks.',
         stats: {
             maxSpeed: 55.88,
             maxAcceleration: 1.01,
@@ -82,7 +82,7 @@
     });
     window.SubwayBuilderAPI.trains.modifyTrainType('commuter-rail-diesel', {
         name: 'BiLevel Diesel Commuter Rail',
-        description: 'Diesel Commuter for longer distances coming in set of 1 locomotive and 5 bilevels or 2 locomotive and 10 bilevels',
+        description: 'Diesel Commuter for longer distances coming in set of 1 locomotive and 5 bilevels or 2 locomotive and 10 bilevels. These trains can run on electrified track but lack the faster acceleration of electrified trains.',
         stats: {
             maxSpeed: 44.7,
             maxSlopePercentage: 3.5,
