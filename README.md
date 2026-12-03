@@ -36,7 +36,7 @@ Compared to the base game Heavy Metro, this version is distinct is being faster 
 
 #### Light Metro
 This is based on the fully automated AnsaldoBreda (bought by Hitachi Rail) installed in Honolulu, Hawaii.
-Very similar to the base game Light Metro, these are slightly longer, meaning more capacity.
+Very similar to the base game Light Metro, these are slightly longer, meaning more capacity. Electric alimentation via 3ʳᵈ Rail instead of Metropolis contact wire.
 
 #### Light Rail
 No change from the base game.
