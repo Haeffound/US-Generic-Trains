@@ -29,8 +29,8 @@ Subway Builder US Generic Trains is a mod for the game Subway Builder that repla
 #### Savegame Compatibility
 This mod is fully compatible with existing saves that use base game trains. Even though track spacings are different, Subway Builder preserves distances between built tracks, even on double and quad segments. The only thing that will change is your rolling stock, which will require a fair bit of reconfiguring.
 
-#### Trains in Detail
-# Heavy Metro
+## Trains in Detail
+#### Heavy Metro
 This metro represent the systems build during the 1960s, present in Atlanta, Baltimore, Miami, Washington. They exist in 2 cars-pairs, from 4 to 8 vehicles.
 Compared to the base game Heavy Metro, this UK version is distinct in having significantly smaller cars. But apart from a much lower maximum total capacity, they are balanced similarly to the base game.
 
