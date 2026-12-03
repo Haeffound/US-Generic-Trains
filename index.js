@@ -101,6 +101,10 @@
             minStationLength: 162,
             maxStationLength: 320,
             tphLimit: 30
+                
+            carCost: 3500000,
+            baseTrackCost: 25000,
+            baseStationCost: 55000000,
             trainOperationalCostPerHour: 500,
             carOperationalCostPerHour: 35,
             trackMaintenanceCostPerMeter: 300,
