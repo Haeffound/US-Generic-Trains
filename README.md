@@ -32,11 +32,12 @@ This mod is fully compatible with existing saves that use base game trains. Even
 ## Trains in Detail
 #### Heavy Metro
 This metro represent the systems build during the 1960s, present in Atlanta, Baltimore, Miami, Washington. They exist in 2 cars-pairs, from 4 to 8 vehicles.
-Compared to the base game Heavy Metro, this version is distinct is being faster but less maximum cars and passenger per cars. This allows the vehicle to have longer lines to the suburbs but is not the best in megalopolis with millions to move in a core.
+Compared to the base game Heavy Metro, this version is distinct in being faster and cheaper to maintain but with less capacity (per car and car quantity) and needing straighter lines.
+This allows the vehicle to have longer lines to the suburbs but is not the best in megalopolis with millions to move in a core.
 
 #### Light Metro
-This is based on the fully automated AnsaldoBreda (bought by Hitachi Rail) installed in Honolulu, Hawaii.
-Very similar to the base game Light Metro, these are slightly longer, meaning more capacity. Electric alimentation via 3ʳᵈ Rail instead of Metropolis contact wire.
+The Hitachi Driverless Metro is a modern, fully automated light metro inspired by Honolulu's Skyline system, offering high passenger capacity and high speed.
+Compared to the base game Light Metro, this version is distinct in having slightly higher top speed and capacity and is alimented via a 3ʳᵈ Rail instead of a contact wire, meaning a lower car price and maintenance, at the price of higher track maintenance cost.
 
 #### Light Rail
 No change from the base game.
@@ -50,5 +51,5 @@ This is based on the fully automated AnsaldoBreda (bought by Hitachi Rail) insta
 Similar to the base game, except more passenger and longer dwell time due to the 2 levels.
 
 #### Tram
-This entry completly replace the base game tram with an Automated People Mover, for airport or city downtown. Metromover in Miami is the biggest system in the USA in a Downtown.
-Slow, poor capacity, very inexpensive to build.
+This entry completly replace the base game (beta only) tram with an Automated People Mover, for airport or city downtown. Metromover in Miami is the biggest system in the USA used outside an airport.
+Slow, poor capacity but very inexpensive to build and operate.
