@@ -32,6 +32,23 @@ This mod is fully compatible with existing saves that use base game trains. Even
 ## Trains in Detail
 #### Heavy Metro
 This metro represent the systems build during the 1960s, present in Atlanta, Baltimore, Miami, Washington. They exist in 2 cars-pairs, from 4 to 8 vehicles.
-Compared to the base game Heavy Metro, this UK version is distinct in having significantly smaller cars. But apart from a much lower maximum total capacity, they are balanced similarly to the base game.
+Compared to the base game Heavy Metro, this version is distinct is being faster but less maximum cars and passenger per cars. This allows the vehicle to have longer lines to the suburbs but is not the best in megalopolis with millions to move in a core.
 
-Thanks you
+#### Light Metro
+This is based on the fully automated AnsaldoBreda (bought by Hitachi Rail) installed in Honolulu, Hawaii.
+Very similar to the base game Light Metro, these are slightly longer, meaning more capacity.
+
+#### Light Rail
+No change from the base game.
+
+#### (Electric) Commuter Rail
+This is based on the recently added Stadler KISS to Caltrain. Fast, good capacity.
+Compared to the base game Commuter, this version is distinct by its increased top speed and higher capacity. Longer dwell time is the major trade off to balance it out.
+
+#### Diesel Commuter Rail
+This is based on the fully automated AnsaldoBreda (bought by Hitachi Rail) installed in Honolulu, Hawaii.
+Similar to the base game, except more passenger and longer dwell time due to the 2 levels.
+
+#### Tram
+This entry completly replace the base game tram with an Automated People Mover, for airport or city downtown. Metromover in Miami is the biggest system in the USA in a Downtown.
+Slow, poor capacity, very inexpensive to build.
