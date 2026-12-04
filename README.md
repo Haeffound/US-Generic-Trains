@@ -43,12 +43,12 @@ Compared to the base game Light Metro, this version is distinct in having slight
 No change from the base game.
 
 #### (Electric) Commuter Rail
-This is based on the recently added Stadler KISS to Caltrain. Fast, good capacity.
+This is based on the recently added Stadler KISS to Caltrain. Fast, good capacity. Comes in sets of 7 cars, couplables by two to get a 14-cars unit.
 Compared to the base game Commuter, this version is distinct by its increased top speed and higher capacity. Longer dwell time is the major trade off to balance it out.
 
 #### Diesel Commuter Rail
-This is based on the fully automated AnsaldoBreda (bought by Hitachi Rail) installed in Honolulu, Hawaii.
-Similar to the base game, except more passenger and longer dwell time due to the 2 levels.
+This is based on all the commuters using Bombardier/Hyundai Rotem BiLevel cars with a diesel locomotive in front. Slow, but ample capacity.
+Compared to the base game diesel commuter, this one has more capacity, at the price of higher cost and longer dwell time.
 
 #### Tram
 This entry completly replace the base game (beta only) tram with an Automated People Mover, for airport or city downtown. Metromover in Miami is the biggest system in the USA used outside an airport.
