@@ -24,6 +24,7 @@
             carOperationalCostPerHour: 22,
         },
         appearance: {bodyColor: '#CFD4D9', couplerWidthMultiplier: 2},
+        defaultCars: 4,
     });
     window.SubwayBuilderAPI.trains.modifyTrainType('light-metro', {
         name: 'Hitachi Driverless Metro',
