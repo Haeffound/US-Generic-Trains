@@ -12,6 +12,7 @@
             minStationTurnRadius: 900,
             minCars: 4,
             maxCars: 8,
+            defaultCars: 4,
             carsPerCarSet: 2,
             capacityPerCar: 220,
             seatsPerCar: 66,
@@ -24,7 +25,6 @@
             carOperationalCostPerHour: 22,
         },
         appearance: {bodyColor: '#CFD4D9', couplerWidthMultiplier: 2},
-        defaultCars: 4,
     });
     window.SubwayBuilderAPI.trains.modifyTrainType('light-metro', {
         name: 'Hitachi Driverless Metro',
