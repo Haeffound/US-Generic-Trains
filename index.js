@@ -114,6 +114,7 @@
             maxCars: 4,
             carsPerCarSet: 2,
             capacityPerCar: 100,
+            seatsPerCar: 22,
             carLength: 11.9,
             trainWidth: 3.1,
             carCost: 2_000_000,
