@@ -120,7 +120,7 @@
             minStationLength: 26,
             maxStationLength: 54,
             baseTrackCost: 22_000,
-            baseStationCost: 6_000_000,
+            baseStationCost: 12_000_000,
             trainOperationalCostPerHour: 130,
             carOperationalCostPerHour: 12,
             trackMaintenanceCostPerMeter: 180,
